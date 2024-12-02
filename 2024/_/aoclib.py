@@ -55,9 +55,9 @@ def submit(day, level, answer):
         print('VERDICT : ALREADY SOLVED')
     else:
         print('VERDICT : OK !')
-        fd = shutil.copy(str(day) + ".py", str(day) + "-" + str(level) + ".py")
+        fd = shutil.copy("Day" + str(day) + "/" + str(day) + ".py", "Day" + str(day) + "/" + str(day) + "-" + str(level) + ".py")
         t = datetime.datetime.now().isoformat()
-        with open(fd, "w") as f:
+        with open(fd, "r+") as f:
             content = f.read()
             f.seek(0, 0)
             f.write("# Completed by Braeden Moore\n# " + t + "\n" + content)
