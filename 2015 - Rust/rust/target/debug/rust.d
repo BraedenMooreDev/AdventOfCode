@@ -1,0 +1,1 @@
+C:\Users\braed\Documents\Programs\Advent\2015\ -\ Rust\rust\target\debug\rust.exe: C:\Users\braed\Documents\Programs\Advent\2015\ -\ Rust\rust\src\day3.rs C:\Users\braed\Documents\Programs\Advent\2015\ -\ Rust\rust\src\main.rs
