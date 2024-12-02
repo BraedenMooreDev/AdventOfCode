@@ -53,12 +53,6 @@ def submit(day, level, answer):
         # You will get this if you submit on a level you already solved.
         # Usually happens when you forget to switch from `PART = 1` to `PART = 2`
         print('VERDICT : ALREADY SOLVED')
-        fd = shutil.copy("Day" + str(day) + "/" + str(day) + ".py", "Day" + str(day) + "/" + str(day) + "-" + str(level) + ".py")
-        t = datetime.datetime.now().isoformat()
-        with open(fd, "r+") as f:
-            content = f.read()
-            f.seek(0, 0)
-            f.write("# Completed by Braeden Moore\n# " + t + "\n" + content)
     else:
         print('VERDICT : OK !')
         fd = shutil.copy(str(day) + ".py", str(day) + "-" + str(level) + ".py")

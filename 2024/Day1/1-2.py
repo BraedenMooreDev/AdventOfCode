@@ -1,9 +1,10 @@
 # Completed by Braeden Moore
 # 2024-12-01T23:14:25.714772
-import os, sys
+import os, sys, re
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
-from aoclib import *
-DAY = 1
+from _.aoclib import *
+DAY_STRING = os.path.basename(__file__)
+DAY = int(re.search("\d+", DAY_STRING).group())
 PART = 2
 
 input = get_input(DAY)
